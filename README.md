@@ -514,7 +514,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Issues**: [GitHub Issues](https://github.com/suchith83/compare-models/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/suchith83/compare-models/discussions)
-- **Email**: suchith83@github.com
+- **Email**: suchithkoduru@gmail.com
 
 ## 📚 Additional Resources
 
